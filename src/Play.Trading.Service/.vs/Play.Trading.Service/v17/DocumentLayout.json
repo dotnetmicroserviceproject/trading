@@ -1,0 +1,346 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\statemachines\\purchasestatemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:statemachines\\purchasestatemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\statemachines\\purchasestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:statemachines\\purchasestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\play.trading.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:play.trading.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:dtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\contracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:contracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\controllers\\storecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:controllers\\storecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\exceptions\\unknownitemexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:exceptions\\unknownitemexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\signalr\\useridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:signalr\\useridprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\signalr\\messagehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:signalr\\messagehub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\settings\\queuesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:settings\\queuesettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:entities\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\entities\\productitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:entities\\productitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|c:\\users\\pc\\c-sharpprojects\\microservice\\ecommerce\\trading\\src\\play.trading.service\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A519ABDF-F1D8-4C40-BC6A-6C169C31431E}|Play.Trading.Service.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAADQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T15:53:51.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Play.Trading.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Play.Trading.Service.csproj",
+              "RelativeDocumentMoniker": "Play.Trading.Service.csproj",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Play.Trading.Service.csproj",
+              "RelativeToolTip": "Play.Trading.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-13T15:54:07.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PurchaseController.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:54:56.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PurchaseState.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\StateMachines\\PurchaseState.cs",
+              "RelativeDocumentMoniker": "StateMachines\\PurchaseState.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\StateMachines\\PurchaseState.cs",
+              "RelativeToolTip": "StateMachines\\PurchaseState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:05:18.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T16:01:17.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T16:01:08.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PurchaseStateMachine.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\StateMachines\\PurchaseStateMachine.cs",
+              "RelativeDocumentMoniker": "StateMachines\\PurchaseStateMachine.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\StateMachines\\PurchaseStateMachine.cs*",
+              "RelativeToolTip": "StateMachines\\PurchaseStateMachine.cs*",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAqwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:12:28.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dtos.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Dtos.cs",
+              "RelativeDocumentMoniker": "Dtos.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Dtos.cs",
+              "RelativeToolTip": "Dtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:47:26.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Contracts.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Contracts.cs",
+              "RelativeDocumentMoniker": "Contracts.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Contracts.cs",
+              "RelativeToolTip": "Contracts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T16:18:31.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StoreController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Controllers\\StoreController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StoreController.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Controllers\\StoreController.cs",
+              "RelativeToolTip": "Controllers\\StoreController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:14:59.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UnknownItemException.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Exceptions\\UnknownItemException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\UnknownItemException.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Exceptions\\UnknownItemException.cs",
+              "RelativeToolTip": "Exceptions\\UnknownItemException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:08:02.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserIdProvider.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\SignalR\\UserIdProvider.cs",
+              "RelativeDocumentMoniker": "SignalR\\UserIdProvider.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\SignalR\\UserIdProvider.cs",
+              "RelativeToolTip": "SignalR\\UserIdProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:07:31.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MessageHub.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\SignalR\\MessageHub.cs",
+              "RelativeDocumentMoniker": "SignalR\\MessageHub.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\SignalR\\MessageHub.cs",
+              "RelativeToolTip": "SignalR\\MessageHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:07:27.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "QueueSettings.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Settings\\QueueSettings.cs",
+              "RelativeDocumentMoniker": "Settings\\QueueSettings.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Settings\\QueueSettings.cs",
+              "RelativeToolTip": "Settings\\QueueSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:07:08.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Entities\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Entities\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Entities\\ApplicationUser.cs",
+              "RelativeToolTip": "Entities\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:00:19.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Entities\\ProductItem.cs",
+              "RelativeDocumentMoniker": "Entities\\ProductItem.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Entities\\ProductItem.cs",
+              "RelativeToolTip": "Entities\\ProductItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:00:58.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "Entities\\CartItem.cs",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Entities\\CartItem.cs",
+              "RelativeToolTip": "Entities\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:01:19.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\PC\\c-SharpProjects\\MicroService\\Ecommerce\\Trading\\src\\Play.Trading.Service\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-13T16:01:26.484Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 174,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 670,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
